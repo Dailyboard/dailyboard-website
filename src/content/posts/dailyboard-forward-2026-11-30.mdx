@@ -1,0 +1,59 @@
+---
+pubDate: 2026-11-30
+title: "Dailyboard, Forward — November 30, 2026"
+description: "Capture commitments with Quick Add, find keyboard shortcuts in one place, and keep your backlog up to date with fewer repeated requests."
+category: "Product update"
+---
+
+A useful thought rarely arrives while you are looking at exactly the right board. This edition of **Dailyboard, Forward** introduces Quick Add, a keyboard shortcut guide, and improvements to the everyday work of opening, updating and returning to your commitments.
+
+## In this update
+
+- [Capture a commitment without leaving your current page.](#capture-with-quick-add)
+- [Find the keyboard shortcuts that fit your workflow.](#find-your-shortcuts)
+- [Keep your Backlog current with fewer repeated requests.](#less-repeated-loading)
+- [Catch up on mobile refinements and smaller fixes.](#also-improved)
+
+<h2 id="capture-with-quick-add" style="scroll-margin-top:6rem">Capture with Quick Add</h2>
+
+While signed in, press **⌘ Shift K** on a Mac or **Ctrl Shift K** on Windows and Linux. In your **phone's browser**, tap the **+** launcher. Quick Add opens over the current page, so you can capture the thought without first navigating to another board.
+
+Write what you want to get done and add a date in the same input. For example, **Prepare the customer workshop tomorrow** turns “tomorrow” into a visible date pill. Date recognition currently understands English expressions, including **today**, **next Friday** and **in 2 weeks**; your commitment text can be in another language. Check the displayed date before saving. If you meant the word literally, Backspace can restore the recognized phrase for correction.
+
+<img src="/images/updates/2026-11-30/quick-add@3x.png" alt="Quick Add with the fictional text Prepare the customer workshop and tomorrow recognized as a December 1 date pill." width="580" height="130" loading="lazy" style="width:100%;max-width:580px;height:auto;margin:2rem auto" />
+
+Use the contextual suggestions to choose an organization, a board or a person with **@**. When opened on a board, Quick Add uses that board unless you choose another. From other pages, select a destination before saving. A dated commitment defaults to you; assigning it to someone else requires a date. Without a date, it goes to the top of your personal Backlog, without an assignee.
+
+**Enter** saves and closes Quick Add. **Shift Enter** saves and keeps it open for the next commitment, retaining the destination. If a suggestion is selected, Enter accepts that suggestion first. On a phone, use the send control. Closing the composer keeps an unfinished draft for reopening; that is not a promise of syncing drafts between devices.
+
+Undated creation no longer needs to fetch the entire Backlog before sending the commitment. The server assigns its position during the save. Quick Add still waits for the save to succeed before clearing the input.
+
+<h2 id="find-your-shortcuts" style="scroll-margin-top:6rem">Find your shortcuts</h2>
+
+On desktop, open **Keyboard shortcuts** from the keyboard icon above the theme switch, or press **⌘ /** on a Mac and **Ctrl /** on Windows or Linux. The guide groups actions into General, Commitments and Board, and shows the keys for your platform.
+
+<img src="/images/updates/2026-11-30/keyboard-shortcuts@3x.png" alt="The desktop keyboard shortcut guide with General, Commitments and Board groups and Mac-specific key combinations." width="897" height="670" loading="lazy" style="width:100%;max-width:897px;height:auto;margin:2rem auto" />
+
+Try **T** to return to today, **B** for Backlog, **O** for Overdue, or **V** to switch between full and compact board views. **D** changes the theme. The guide also explains editing, selecting and cloning commitments, so you can learn one useful shortcut at a time.
+
+Global shortcuts pause while you are typing or using a dialog. Opening a dialog or drawer also no longer starts by focusing a close or cancel control and displaying its tooltip; keyboard navigation remains available when you need it.
+
+<h2 id="less-repeated-loading" style="scroll-margin-top:6rem">Less repeated loading</h2>
+
+Backlog now applies incoming commitment changes to the list it has already loaded, instead of repeatedly fetching the whole list after edits, creations or status changes. It still refreshes when needed to recover a connection or retry a failed load. This reduces redundant network work while keeping the open list current; it does not mean every request or synchronization delay has been eliminated.
+
+We also removed unnecessary Jira-reference refreshes when an update only changes a commitment's status or order. Description and link changes can still refresh the reference. For shared Google Calendar events, another participant's sync no longer replaces the creator-owned link merely because Google returns a different participant-specific address.
+
+These are targeted changes to repeated work. Calendar synchronization and mobile connection errors remain part of ongoing reliability investigations.
+
+<h2 id="also-improved" style="scroll-margin-top:6rem">Also improved</h2>
+
+- **Return to your last board.** Opening Dailyboard at its home address restores the last board visited by the signed-in account on that device. A direct link still takes you to its intended page, and deliberately going home remains possible.
+- **A steadier phone Inbox.** Backlog and Overdue reserve room for their counters while loading, so the tabs do not shift when the numbers arrive. Loading uses the familiar spinners, and touching the navigation menu no longer leaves a hover highlight behind.
+- **More room for signing in.** Authentication forms fill the narrow screen and remain scrollable when needed. This applies to the phone browser; desktop keeps its compact form layout.
+- **Safer description editing.** Empty or whitespace-only descriptions show validation instead of reaching link parsing. Long URL titles wrap within the board and mobile details instead of spilling into neighboring content.
+- **Native testing has moved forward.** iOS testing now includes Quick Add in TestFlight build 1.0 (20). The earlier initial-theme fix was confirmed on an iPhone: a fresh installation can start with the phone's dark appearance. It does not add a continuously following “System” preference. Android has a closed Google Play test track; the Quick Add update was submitted as build 1.0 (8). These are beta distribution paths, not a public store launch.
+
+A system-wide macOS capture window is also being developed. The Quick Add described above works inside Dailyboard; the separate desktop application is not being announced as generally available.
+
+Try capturing your next commitment before switching away from what you are doing, and tell us where the flow still gets in your way.
