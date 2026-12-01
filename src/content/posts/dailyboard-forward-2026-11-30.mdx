@@ -1,7 +1,7 @@
 ---
 pubDate: 2026-11-30
 title: "Dailyboard, Forward — November 30, 2026"
-description: "Capture commitments with Quick Add, find keyboard shortcuts in one place, and keep your backlog up to date with fewer repeated requests."
+description: "Capture commitments with Quick Add, find keyboard shortcuts in one place, and catch up on performance improvements and smaller fixes."
 category: "Product update"
 ---
 
@@ -11,7 +11,6 @@ A useful thought rarely arrives while you are looking at exactly the right board
 
 - [Capture a commitment without leaving your current page.](#capture-with-quick-add)
 - [Find the keyboard shortcuts that fit your workflow.](#find-your-shortcuts)
-- [Keep your Backlog current with fewer repeated requests.](#less-repeated-loading)
 - [Catch up on mobile refinements and smaller fixes.](#also-improved)
 
 <h2 id="capture-with-quick-add" style="scroll-margin-top:6rem">Capture with Quick Add</h2>
@@ -38,16 +37,10 @@ Try **T** to return to today, **B** for Backlog, **O** for Overdue, or **V** to 
 
 Global shortcuts pause while you are typing or using a dialog. Opening a dialog or drawer also no longer starts by focusing a close or cancel control and displaying its tooltip; keyboard navigation remains available when you need it.
 
-<h2 id="less-repeated-loading" style="scroll-margin-top:6rem">Less repeated loading</h2>
-
-Backlog now applies incoming commitment changes to the list it has already loaded, instead of repeatedly fetching the whole list after edits, creations or status changes. It still refreshes when needed to recover a connection or retry a failed load. This reduces redundant network work while keeping the open list current; it does not mean every request or synchronization delay has been eliminated.
-
-We also removed unnecessary Jira-reference refreshes when an update only changes a commitment's status or order. Description and link changes can still refresh the reference. For shared Google Calendar events, another participant's sync no longer replaces the creator-owned link merely because Google returns a different participant-specific address.
-
-These are targeted changes to repeated work. Calendar synchronization and mobile connection errors remain part of ongoing reliability investigations.
-
 <h2 id="also-improved" style="scroll-margin-top:6rem">Also improved</h2>
 
+- **Performance improvements.** Backlog applies incoming commitment changes to the loaded list without repeatedly fetching it after edits, creations or status changes. It still refreshes to recover a connection or retry a failed load. Jira references no longer refresh for status or order changes alone; description and link changes can still trigger a refresh. These changes reduce redundant requests, but do not eliminate every request or synchronization delay.
+- **Stable Google Calendar links.** For shared events, another participant's sync no longer replaces the creator-owned link with a participant-specific address. Calendar synchronization and mobile connection errors remain under investigation.
 - **Return to your last board.** Opening Dailyboard at its home address restores the last board visited by the signed-in account on that device. A direct link still takes you to its intended page, and deliberately going home remains possible.
 - **A steadier phone Inbox.** Backlog and Overdue reserve room for their counters while loading, so the tabs do not shift when the numbers arrive. Loading uses the familiar spinners, and touching the navigation menu no longer leaves a hover highlight behind.
 - **More room for signing in.** Authentication forms fill the narrow screen and remain scrollable when needed. This applies to the phone browser; desktop keeps its compact form layout.
