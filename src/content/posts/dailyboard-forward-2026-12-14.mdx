@@ -1,0 +1,41 @@
+---
+pubDate: 2026-12-14
+title: "Dailyboard, Forward — December 14, 2026"
+description: "See where Quick Add will save your commitment, keep your choices while capturing a list, and return to the same person on a phone."
+category: "Product update"
+---
+
+This edition of **Dailyboard, Forward** makes it easier to keep your place: on the board you are working with, while capturing several commitments, and when returning to Dailyboard on your phone.
+
+## In this update
+
+- [See the destination before saving with Quick Add.](#quick-add-context)
+- [Keep your choices while capturing several commitments.](#keep-your-choices)
+- [Catch up on mobile navigation and reliability improvements.](#also-improved)
+
+<h2 id="quick-add-context" style="scroll-margin-top:6rem">Quick Add starts with your board</h2>
+
+Open Quick Add while viewing a board, and its organization and board now appear as editable pills in the input. You can see where the commitment will go before writing it, or change the destination without leaving the composer. This also addresses cases where opening Quick Add from an organization's personal board left those pills missing.
+
+On a computer, press **⌘ Shift K** on a Mac or **Ctrl Shift K** on Windows and Linux. In your **phone's browser**, use the **+** launcher. Start typing after the destination pills, add a date if needed, and check your choices before saving. For example, “Prepare the team workshop tomorrow” gives you a commitment for the next day; date expressions currently use English.
+
+<img src="/images/updates/2026-12-14/quick-add-context@3x.png" alt="Quick Add on a QA board, with editable organization and board pills followed by a fictional workshop commitment and a December 15 date." width="574" height="158" loading="lazy" style="width:100%;max-width:574px;height:auto;margin:2rem auto" />
+
+Opening Quick Add outside a board still lets you choose a destination. If you have already edited a draft, closing and reopening it keeps your choices rather than replacing them with another board's defaults.
+
+<h2 id="keep-your-choices" style="scroll-margin-top:6rem">Capture the next commitment with less repetition</h2>
+
+When several commitments belong to the same board, person or day, use **Shift Enter** to save one and keep Quick Add open. Your visible organization, board, person and date pills stay in place, in the same order. Only the description clears, and you can immediately type the next item.
+
+This is useful for turning meeting notes into a short list of commitments: choose the destination and date once, then capture each item separately. Change any pill when the next item needs a different choice. Use **Enter** to save and close when you are finished; if a suggestion is selected, Enter accepts that suggestion first.
+
+<h2 id="also-improved" style="scroll-margin-top:6rem">Also improved</h2>
+
+- **Return to the same person on your phone.** The mobile board view remembers the person you selected for that board and account on the current device. Reopening the board restores that selection and brings it into view. This is available in the phone browser and the newer iOS TestFlight beta; older installed apps need an update. The Android update has been submitted to the closed test track, but its availability to testers is not yet confirmed.
+- **Clearer Jira reconnection.** When a Jira connection can no longer be renewed, integration settings offer **Connect** so you can reconnect your personal Jira account and resume loading issue details. This does not prevent every interruption to a Jira connection.
+- **More resilient board loading.** Personal boards can recover from a temporary loading timeout before asking you to retry. Persistent failures still need attention; this does not mean the underlying slowdowns are all resolved.
+- **Better investigation of mobile errors.** Native beta diagnostics provide more useful information for investigating failures. We continue to track recurring loading and connection problems, without treating a quiet period as proof of a fix.
+
+Native testing remains separate from the phone browser: iOS is distributed through TestFlight and Android through a closed Google Play test track. The separate macOS capture app is still in development; this edition does not announce a public desktop or mobile store launch.
+
+Try Quick Add on a board you use often, and let us know where you still have to repeat a choice that Dailyboard could remember for you.
